@@ -6,8 +6,6 @@ I'm a developer based in Jakarta, Indonesia. I work as a Subject Development Off
 
 I'm pursuing a bachelor's degree in Data Science and a master's degree in Computer Science at BINUS University.
 
-Open to remote work and freelance projects.
-
 [Portfolio](https://portfolio.veron-fujimori.workers.dev/) | [CV](https://portfolio.veron-fujimori.workers.dev/resume/) | [LinkedIn](https://www.linkedin.com/in/veron-fujimori-336416298) | [Email](mailto:veron.fujimori18@gmail.com)
 
 ## Selected projects
