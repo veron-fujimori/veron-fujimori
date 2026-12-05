@@ -14,7 +14,7 @@ I'm pursuing a bachelor's degree in Data Science and a master's degree in Comput
 A practice and exam platform I built and maintain for over 200 BINUS students, with automated problem generation, Python code execution, and grading.
 
 **[AY](https://github.com/veron-fujimori/AY-TPA-Web)**\
-A full-stack social networking app with discussion threads, communities, and real-time chat, built with Svelte, Go, and gRPC.
+A full-stack replica of X (formerly Twitter) with discussion threads, communities, and real-time chat, built with Svelte, Go, and gRPC.
 
 **[Intel-Framework OSINT AI](https://github.com/reinhartgw/intel-framework-osint-ai)**\
 A collaborative RAG-based fact-checking system that assesses claims against Indonesian news articles.
