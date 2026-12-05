@@ -1,68 +1,33 @@
-Subject Coordinator and Data Science undergraduate with a deep interest in
-how AI systems can be designed to reason, act, and adapt autonomously.
+# Hi, I'm Veron
 
-Currently focused on **Agentic AI** and **Retrieval-Augmented Generation (RAG)**,
-building an understanding of how language models can be grounded in real-world
-knowledge and orchestrated into reliable, goal-driven systems.
+I'm a developer based in Jakarta, Indonesia, working across full-stack development, data analytics, and AI. I work as a Subject Development Officer at BINUS University, where I oversee lab course development and mentor technical teams.
 
-Open to freelance projects at the intersection of AI and practical engineering.
+I'm also pursuing degrees in Data Science and Computer Science. I'm open to remote work and freelance projects.
 
-<br>
+[Portfolio](https://portfolio.veron-fujimori.workers.dev/) | [CV](https://portfolio.veron-fujimori.workers.dev/resume/) | [LinkedIn](https://www.linkedin.com/in/veron-fujimori-336416298)
 
-## Tech Stack
+## Selected projects
 
-**AI / ML**
+- **SciComp**: An internal platform I built and maintain for Scientific Computing at BINUS. It generates practice and exam questions, runs Python submissions, and grades them automatically. Used by over 200 students. The source code is internal.
+- **[AY](https://github.com/veron-fujimori/AY-TPA-Web)**: A web application inspired by X, with threads, communities, and real-time messaging. Built with Svelte, Go, gRPC, PostgreSQL, and Redis.
+- **[Intel-Framework OSINT AI](https://github.com/reinhartgw/intel-framework-osint-ai)**: A collaborative fact-checking project that uses RAG to assess claims against Indonesian news articles.
+- **[Issue Diversion Detector](https://github.com/veron-fujimori/issue-diversion-detector)**: A research pipeline and dashboard for identifying potential shifts in attention across trending topics on X in Indonesia.
+- **[PAIHub](https://github.com/veron-fujimori/PAIHub)**: A Go application for accessing local AI coding tools and Ollama from a browser, including from a phone.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+## Tools I work with
 
-**Languages**
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, Go, TypeScript, SQL, Rust, R |
+| Web development | React, Vue, Svelte, Next.js, Tailwind CSS, FastAPI, gRPC |
+| Data analytics | Pandas, Excel, Power BI, Streamlit, Plotly, RapidMiner |
+| AI and machine learning | PyTorch, scikit-learn, RAG, LangGraph, OpenAI API, Ollama |
+| Databases and deployment | PostgreSQL, MySQL, Redis, Pinecone, Docker, GitHub Actions |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+## Research
 
-**Backend & API**
+I'm currently studying how Indonesian AI-generated text detectors respond to paraphrasing and informal writing, including whether they incorrectly flag human-written text.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat-square&logo=google&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+## Contact
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Database**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Other**
-
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-<br>
-
-## Currently Exploring
-
-**Agentic AI**: designing autonomous systems that can plan and execute multi-step tasks independently
-
-**RAG (Retrieval-Augmented Generation)**: connecting language models to external knowledge for more reliable, grounded outputs
-
-<br>
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/veron-fujimori)
+Email: [veron.fujimori18@gmail.com](mailto:veron.fujimori18@gmail.com)
